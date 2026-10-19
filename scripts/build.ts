@@ -405,7 +405,9 @@ const TEAM_SHUFFLE_SCRIPT = `(function(){var grid=document.querySelector('[data-
 
 const TEAMS = [
   { slug: "brainchop", name: "brainchop", peak: "jpg", logo: "logo-transparent.png", png: { width: 336, height: 336 } },
+  { slug: "cobralab", name: "CoBrALab", peak: "png", logo: "logo.png", png: { width: 286, height: 336 } },
   { slug: "dipy", name: "DIPY", peak: "png", logo: "logo.png", png: { width: 336, height: 92 } },
+  { slug: "dnp", name: "DNP", peak: "png", logo: "logo.png", png: { width: 281, height: 336 } },
   { slug: "fideus", name: "fideus labs", peak: "png", logo: "logo.png", png: { width: 266, height: 336 } },
   // The supplied SVG's white wordmark does not stay legible on all themes.
   // Use the contrast-corrected PNG in the directory; retain the SVG in source.
